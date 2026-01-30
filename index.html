@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CompTIA A+ Acronym Trainer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>CompTIA A+ Acronym Trainer</h1>
+
+    <div class="acronym-card">
+      <div class="acronym-display">
+        <span id="acronym"></span>
+      </div>
+      <div class="definition-display">
+        <!-- Example: Authentication, Authorization, and Accounting -->
+        <span id="definition-prefix"></span>
+        <input id="missing-word" type="text" autocomplete="off" />
+        <span id="definition-suffix"></span>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="check-btn">Check</button>
+      <button id="next-btn">Next</button>
+    </div>
+
+    <div id="feedback"></div>
+    <div id="score"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
